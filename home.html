@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="shortcut icon" href="imagem/venus-v.png" type="image/x-icon">
+    <title>Venús Robusta</title>
+</head>
+<body onresize="redimencionar()" onload="redimencionar()">
+    <header>
+       <img src="imagem/venus-v.png" alt="logo venus" class="imgHeader">
+       <div class="textHeader">
+           <h1>Venús Robusta</h1>
+           <h2>Imobiliário & Gestão de Empreendimentos</h2> 
+       </div>
+       <div id="time">
+
+        <span id="hora">
+        </span>
+
+        <span id="dia">
+        </span>
+    </div>
+    </header>
+
+    <section>
+        <aside>
+            <div id="user">
+                <img src="imagem/usuario.png" alt="imagem de usuário" class="userImage" onclick="showimg()">
+
+                <div id="edtimguser">
+
+                  <form action="#" method="post" enctype="multipart/form-data">
+
+                    <h4>Escolhe uma nova imagem de usuário</h4>
+
+                    <img src="imagem/usuario.png" alt="imagem de usuário">
+
+                    <label for="edtImgUser">Imagem</label>
+
+                    <input type="file" name="edtImgUser" id="edtImgUser">
+
+                    <button type="submit">Alterar Imagem</button>
+                    <button type="button" onclick="javascript:document.location.href='home.php'">Voltar</button>
+
+                  </form>
+                </div>
+
+                <div class="userText">
+                    <span class="userName">Ismael Bastos</span>
+                    <span class="userName">Admin</span>
+                </div>
+                <div id="definicao">
+                    <abbr title="Definições"><img src="imagem/setting.png" alt="" ></abbr>
+                    <ul id="definition">
+                        <li><a href="informação.php">Informações</a></li>
+                        <li><a href="index.php">Terminar Sessão</a></li>
+                        <li><a href="actualizar.php">Editar Dados</a></li>
+                    </ul>
+                </div>
+            </div>
+            <nav>
+                <h2 class="flex" id="esconderMenu" > <img src="imagem/menu.png" alt="" id="iconMenu"><span id="tituloMenu">Menu</span></h2>
+                <ul id="asideMenu">
+                <li> <a href="home.html"> <img src="imagem/home.png" alt="home"> Home</a></li>
+                    <li> <a href="venda.html"> <img src="imagem/compra2.png" alt="venda"> Venda</a></li>
+                    <li> <a href="compra.html"> <img src="imagem/compra1.png" alt="compra"> Compra</a></li>
+                    <li> <a href="stock.html"> <img src="imagem/stock1.png" alt="stock"> Stock</a></li>
+                    <li> <a href="logistica.html"> <img src="imagem/logistica.png" alt="logistica"> Logistíca</a></li>
+                    <li> <a href="usuario.html"> <img src="imagem/usuarios.png" alt="usuarios"> Usuário</a></li>
+                    <li> <a href="cadastro.html"> <img src="imagem/cadastro.png" alt="cadastro"> Cadastro</a></li>
+                    <li> <a href="relatorio.html"> <img src="imagem/stock2.png" alt="relatorio"> Relatório</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="colorNone">
+            <article>
+            
+                <div class="slider">
+                    <div class="slides">
+                        <input type="radio" name="radio-btn" id="radio1">
+                        <input type="radio" name="radio-btn" id="radio2">
+                        <input type="radio" name="radio-btn" id="radio3">
+                        <input type="radio" name="radio-btn" id="radio4">
+                        <input type="radio" name="radio-btn" id="radio5">
+                        <input type="radio" name="radio-btn" id="radio6">
+        
+                        <div class="slide first">
+                            <img src="imagem/gallery-1-800x450.jpg" alt="img1" class="tamanho">
+                        </div>
+                        <div class="slide ">
+                            <img src="imagem/gallery-1-840x357.jpg" alt="img1" class="tamanho">
+                        </div>
+                        <div class="slide ">
+                            <img src="imagem/gallery-1-960x560.jpg" alt="img1" class="tamanho">
+                        </div>
+                        <div class="slide ">
+                            <img src="imagem/gallery-2-800x450.jpg" alt="img1" class="tamanho">
+                        </div>
+                        <div class="slide ">
+                            <img src="imagem/gallery-3-800x450.jpg" alt="img1" class="tamanho">
+                        </div>
+                        <div class="slide ">
+                            <img src="imagem/gallery-4-800x450.jpg" alt="img1" class="tamanho"e>
+                        </div>
+        
+                        <div class="navegation">
+                            <div class="auto-btn1"></div>
+                            <div class="auto-btn2"></div>
+                            <div class="auto-btn3"></div>
+                            <div class="auto-btn4"></div>
+                            <div class="auto-btn5"></div>
+                            <div class="auto-btn6"></div>
+                        </div>
+        
+        
+                    </div>
+                </div>
+        
+                <div class="manual-navegation">
+                    <label for="radio1" class="manual-btn"></label>
+                    <label for="radio2" class="manual-btn"></label>
+                    <label for="radio3" class="manual-btn"></label>
+                    <label for="radio4" class="manual-btn"></label>
+                    <label for="radio5" class="manual-btn"></label>
+                    <label for="radio6" class="manual-btn"></label>
+                </div>
+            </article>
+        </main>
+    </section>
+
+    <footer >
+
+        <div class="divTextFooter">
+            <span class="textFooter"><a href="contacto.php" target="_blank">Contacte-nos | </a></span>
+            <span class="textFooter"><a href="contacto.php" target="_blank"> Desenvolvido Por GSI |</a></span>
+            <span class="textFooter"><a href="contacto.php" target="_blank"> &copy; Todos os direitos reservados por GSI</a></span>
+        </div>
+    
+    </footer>
+    <script src="js/funtion.js"></script>
+</body>
+</html>
